@@ -1,0 +1,14 @@
+torch
+torchaudio
+numpy
+streamlit
+matplotlib
+scipy
+sounddevice
+soundfile
+jiwer
+openai-whisper
+plotly
+librosa
+pesq
+pytest
